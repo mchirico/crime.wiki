@@ -34,13 +34,13 @@ counts <- counts[order(-counts$Counts),]
 counts
 ```
 
-|No. |       week|             TEXT_GENERAL_CODE| count|
-|1 |2006-01-01| Aggravated Assault No Firearm|   108|
-|2 |2006-01-01         | Burglary Residential |  149|
-|3 |2006-01-01         |  Motor Vehicle Theft |  148|
-|4 |2006-01-01         |   Robbery No Firearm |  104|
-|5 |2006-01-01         |   Theft from Vehicle |  214|
-|6 |2006-01-01          |              Thefts|   470|
+| No. |       week|             TEXT_GENERAL_CODE| count |
+| 1 |2006-01-01| Aggravated Assault No Firearm|   108 |
+| 2 |2006-01-01         | Burglary Residential |  149 |
+| 3 |2006-01-01         |  Motor Vehicle Theft |  148 |
+| 4 |2006-01-01         |   Robbery No Firearm |  104 |
+| 5 |2006-01-01         |   Theft from Vehicle |  214 |
+| 6 |2006-01-01          |              Thefts|   470 |
 
 ```r
 # Top 6 cimes:
