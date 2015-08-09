@@ -4,7 +4,9 @@ The MIT License (MIT)
 Copyright (c) 2015 Mike Chirico
 
 Police reports from Philadelphia are available from [OpenDataPhilly](
-https://www.opendataphilly.org/dataset/philadelphia-police-part-one-crime-incidents)
+https://www.opendataphilly.org/dataset/philadelphia-police-part-one-crime-incidents).  If you scroll down, you'll see graphs and maps of crime in Philadelphia.  There's been talk of increases in reported crime, combined with a decrease in arrests for 2015. But is that the true trend?  Why not take a look at the data yourself.
+
+This is an ongoing project, inspired Kaggle's [San Francisco Crime Classification](https://www.kaggle.com/c/sf-crime).
 
 
 ```r
