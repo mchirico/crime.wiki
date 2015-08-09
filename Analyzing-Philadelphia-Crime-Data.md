@@ -134,3 +134,69 @@ ggplot(z,aes(y=count,x=as.Date(week)))+
 # Hmm... This seems to show it's on the decline
 
 ```
+
+#Maps
+
+```{r}
+# You can create map where every you like
+
+map0 <- qmap("cheltenham pa", color="bw", fill = FALSE, add = TRUE,zoom = 13,legend = 'topleft')
+map1 <- qmap("philadelphia", color="bw", fill = FALSE, add = TRUE,zoom = 14,legend = 'topleft')
+
+# Repeat filter from above...makes it easier to modify
+x <- filter(d,
+         grepl('Thefts',TEXT_GENERAL_CODE) |
+         grepl('Theft from Vehicle',TEXT_GENERAL_CODE) |
+         grepl('Burglary Residential',TEXT_GENERAL_CODE) |  
+         grepl('Aggravated Assault No Firearm',TEXT_GENERAL_CODE)|
+           grepl('Robbery No Firearm',TEXT_GENERAL_CODE)|
+          grepl('Motor Vehicle Theft',TEXT_GENERAL_CODE))
+
+
+# Let's try this with the first map
+p <- map0 +
+     geom_point(data=x, aes(x=POINT_X, y=POINT_Y, 
+                               color=factor(TEXT_GENERAL_CODE)), alpha=0.85) +
+     guides(colour = guide_legend(override.aes = list(alpha=1.0, size=6.0),
+                                  title="Type of Crime")) +
+   scale_colour_brewer(type="sequential",palette="Set3") + 
+       ggtitle("Crime in Philadelphia") +
+     theme_light(base_size=20) +
+     theme(axis.line=element_blank(),
+           axis.text.x=element_blank(),
+           axis.text.y=element_blank(),
+           axis.ticks=element_blank(),
+           axis.title.x=element_blank(),
+           axis.title.y=element_blank())
+
+
+
+# To save image (Note may need to install.packages("Cairo")
+#ggsave(p, file="map0.png", scale=2)
+p
+
+
+# Taking a look at this data with the 2nd map
+
+p <- map1 +
+     geom_point(data=x, aes(x=POINT_X, y=POINT_Y, 
+                               color=factor(TEXT_GENERAL_CODE)), alpha=0.85) +
+     guides(colour = guide_legend(override.aes = list(alpha=1.0, size=6.0),
+                                  title="Type of Crime")) +
+   scale_colour_brewer(type="sequential",palette="Set3") + 
+       ggtitle("Crime in Philadelphia") +
+     theme_light(base_size=20) +
+     theme(axis.line=element_blank(),
+           axis.text.x=element_blank(),
+           axis.text.y=element_blank(),
+           axis.ticks=element_blank(),
+           axis.title.x=element_blank(),
+           axis.title.y=element_blank())
+
+#ggsave(p, file="map1.png", scale=2)
+p
+
+
+
+```
+
