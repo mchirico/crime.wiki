@@ -103,7 +103,7 @@ ggplot(z,aes(y=count,x=as.Date(week),
 
 ```
 
-[![alt text](https://github.com/mchirico/crime/blob/master/images/screenShot0.png)](https://github.com/mchirico/crime/blob/master/images/screenShot0.png)
+[![alt text](https://github.com/mchirico/crime/blob/master/images/screenShot0.png)](https://raw.githubusercontent.com/mchirico/crime/master/images/screenShot0.png)
 
 
 
