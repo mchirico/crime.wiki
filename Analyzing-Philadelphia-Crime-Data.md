@@ -50,7 +50,7 @@ counts
 |12 |   Homicide - Gross Negligence  |  912 |
 |13 |                          Rape  |  757 |
 |14 |          Homicide - Criminal   |  517 |
-15        Homicide - Justifiable     162
+|15 |       Homicide - Justifiable   |  162 |
 
 
 ```r
