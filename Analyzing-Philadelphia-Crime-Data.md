@@ -120,6 +120,11 @@ ggplot(z,aes(y=count,x=as.Date(week)))+
                                   title="Top 6 Combined"))+
   labs(x="Weekly Totals",y="Count")
 
+
+```
+![alt tag](https://github.com/mchirico/crime/blob/master/images/screenShot1.png)
+
+```{r}
 # Hmm... This seems to show it's on the decline
 
 ```
