@@ -102,7 +102,10 @@ ggplot(z,aes(y=count,x=as.Date(week),
   labs(x="Weekly Totals",y="Count")
 
 ```
-![alt tag](https://github.com/mchirico/crime/blob/master/images/screenShot0.png)
+
+[![alt text](https://github.com/mchirico/crime/blob/master/images/screenShot0.png)](https://github.com/mchirico/crime/blob/master/images/screenShot0.png)
+
+
 
 ```{r}
 # This is a bit confusing. Is crime increasing or decreasing? 
