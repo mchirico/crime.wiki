@@ -207,12 +207,12 @@ p
 #Animated Maps
 
 
-```{r}
+
 [![alt text](https://github.com/mchirico/crime/blob/master/images/cheltenhamPhilly.gif)](https://raw.githubusercontent.com/mchirico/crime/master/images/cheltenhamPhilly.gif)
 
 
 [![alt text](https://github.com/mchirico/crime/blob/master/images/crimePhillyCC.gif)](https://raw.githubusercontent.com/mchirico/crime/master/images/crimePhillyCC.gif)
 
-
+```{r}
 
 ```
