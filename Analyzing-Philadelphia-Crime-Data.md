@@ -35,6 +35,7 @@ counts
 ```
 
 | No. |       week|             TEXT_GENERAL_CODE| count |
+| ------------- |-------------:| ----------------:|--------:|
 | 1 |2006-01-01| Aggravated Assault No Firearm|   108 |
 | 2 |2006-01-01         | Burglary Residential |  149 |
 | 3 |2006-01-01         |  Motor Vehicle Theft |  148 |
