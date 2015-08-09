@@ -34,14 +34,24 @@ counts <- counts[order(-counts$Counts),]
 counts
 ```
 
-| No. |       week|             TEXT_GENERAL_CODE| count |
-| ------------- |-------------:| ----------------:|--------:|
-| 1 |2006-01-01| Aggravated Assault No Firearm|   108 |
-| 2 |2006-01-01         | Burglary Residential |  149 |
-| 3 |2006-01-01         |  Motor Vehicle Theft |  148 |
-| 4 |2006-01-01         |   Robbery No Firearm |  104 |
-| 5 |2006-01-01         |   Theft from Vehicle |  214 |
-| 6 |2006-01-01          |              Thefts|   470 |
+| No. |               TEXT_GENERAL_CODE| count |
+| ------------- | ----------------:|--------:|
+|1 |              Thefts | 242754 |
+|2 |             Theft from Vehicle | 129652 |
+|3 |           Burglary Residential | 85375 |
+|4 | Recovered Stolen Motor Vehicle | 83687 |
+|5 |  Aggravated Assault No Firearm | 60747 |
+|6 |             Robbery No Firearm | 46160 |
+|7 |            Motor Vehicle Theft | 45897 |
+|8 |                Robbery Firearm | 36039 |
+|9 |     Aggravated Assault Firearm | 24665 |
+|10 |      Burglary Non-Residential | 21034 |
+|11 |           Homicide - Criminal |  2452 |
+|12 |   Homicide - Gross Negligence  |  912 |
+|13 |                          Rape  |  757 |
+|14 |          Homicide - Criminal   |  517 |
+15        Homicide - Justifiable     162
+
 
 ```r
 # Top 6 cimes:
