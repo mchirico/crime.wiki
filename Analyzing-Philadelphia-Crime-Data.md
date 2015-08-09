@@ -4,7 +4,7 @@ The MIT License (MIT)
 Copyright (c) 2015 Mike Chirico
 
 Police reports from Philadelphia are available from [OpenDataPhilly](
-https://www.opendataphilly.org/dataset/philadelphia-police-part-one-crime-incidents).  If you scroll down, you'll see graphs and maps of crime in Philadelphia.  There's been talk of increases in reported crime, combined with a decrease in arrests for 2015. But is that the true trend? 
+https://www.opendataphilly.org/dataset/philadelphia-police-part-one-crime-incidents).  If you scroll down, you'll see graphs and maps of crime in Philadelphia.  There's been talk of increases in reported crime, combined with a decrease in arrests for 2015: [Philly.com Arrests down, crime up](http://www.philly.com/philly/news/20150807_Philly_police_stats_show_a_16percent_drop_in_arrests_January-June.html). But is that the true trend? 
 
 The Philadelphia Inquire provides their own [heat map of crime](http://data.inquirer.com/crime/heatmap/). That's certainly nice for getting the quick picture. But, if you really want to dig into where the crime is at, why not take a look at the data yourself.
 
