@@ -132,8 +132,11 @@ ggplot(z,aes(y=count,x=as.Date(week)))+
 
 
 
+
+Hmm... This seems to show it's on the decline. Oh, by the way, did you see the big drop in crime, early 2010? That was from the [North American blizzard](https://en.wikipedia.org/wiki/February_9%E2%80%9310,_2010_North_American_blizzard)
+
 ```{r}
-# Hmm... This seems to show it's on the decline
+
 
 ```
 
