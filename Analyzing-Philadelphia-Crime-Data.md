@@ -208,6 +208,8 @@ p
 
 #Animated Maps
 
+If you're working on Mac OSX, you may need to install ImageMagick. I'm using the library(animation) in R, in addition to ImageMagick.
+
 ```bash
 brew install ImageMagick
 ```
