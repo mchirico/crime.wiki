@@ -101,7 +101,10 @@ ggplot(z,aes(y=count,x=as.Date(week),
                                   title="Type of Crime"))+
   labs(x="Weekly Totals",y="Count")
 
+```
+![alt tag](https://github.com/mchirico/crime/blob/master/images/screenShot0.png)
 
+```{r}
 # This is a bit confusing. Is crime increasing or decreasing? 
 # Let's combine the top 6, then, graph it out.
 
