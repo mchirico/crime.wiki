@@ -1,7 +1,7 @@
 
 
 
-```{r}
+```r
 suppressMessages(library(dplyr))
 library(tidyr)
 suppressMessages(library(ggmap))
@@ -42,7 +42,7 @@ counts
 |5 |2006-01-01         |   Theft from Vehicle |  214|
 |6 |2006-01-01          |              Thefts|   470|
 
-```{r}
+```r
 # Top 6 cimes:
 #********************************************
 #     Thefts 242754
