@@ -160,7 +160,7 @@ p <- map0 +
      guides(colour = guide_legend(override.aes = list(alpha=1.0, size=6.0),
                                   title="Type of Crime")) +
    scale_colour_brewer(type="sequential",palette="Set3") + 
-       ggtitle("Crime in Philadelphia") +
+       ggtitle("Crime in North Philadelphia") +
      theme_light(base_size=20) +
      theme(axis.line=element_blank(),
            axis.text.x=element_blank(),
@@ -175,6 +175,10 @@ p <- map0 +
 #ggsave(p, file="map0.png", scale=2)
 p
 
+```
+[![alt text](https://github.com/mchirico/crime/blob/master/images/map0.png)](https://raw.githubusercontent.com/mchirico/crime/master/images/map0.png)
+
+```{r}
 
 # Taking a look at this data with the 2nd map
 
@@ -196,6 +200,10 @@ p <- map1 +
 #ggsave(p, file="map1.png", scale=2)
 p
 
+```
+[![alt text](https://github.com/mchirico/crime/blob/master/images/map1.png)](https://raw.githubusercontent.com/mchirico/crime/master/images/map1.png)
+
+```{r}
 
 
 ```
