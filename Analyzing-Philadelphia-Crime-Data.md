@@ -125,7 +125,10 @@ ggplot(z,aes(y=count,x=as.Date(week)))+
 
 
 ```
-![alt tag](https://github.com/mchirico/crime/blob/master/images/screenShot1.png)
+
+[![alt text](https://github.com/mchirico/crime/blob/master/images/screenShot1.png)](https://raw.githubusercontent.com/mchirico/crime/master/images/screenShot1.png)
+
+
 
 ```{r}
 # Hmm... This seems to show it's on the decline
