@@ -3,6 +3,10 @@
 The MIT License (MIT)
 Copyright (c) 2015 Mike Chirico
 
+Police reports from Philadelphia are available from [OpenDataPhilly](
+https://www.opendataphilly.org/dataset/philadelphia-police-part-one-crime-incidents)
+
+
 ```r
 suppressMessages(library(dplyr))
 library(tidyr)
