@@ -208,7 +208,9 @@ p
 
 #Animated Maps
 
-
+```bash
+brew install ImageMagick
+```
 
 ![alt tag](https://raw.githubusercontent.com/mchirico/crime/master/images/cheltenhamPhilly.gif)
 
