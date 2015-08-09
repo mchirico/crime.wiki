@@ -8,7 +8,7 @@ https://www.opendataphilly.org/dataset/philadelphia-police-part-one-crime-incide
 
 The Philadelphia Inquire provides their own [heat map of crime](http://data.inquirer.com/crime/heatmap/). That's certainly nice for getting the quick picture. 
 
-If you really want to dig into where the crime is at, why not take a look at the data yourself? 
+However, if you really want to dig into the trends, take a look at the data.
 
 This is an ongoing project, inspired Kaggle's [San Francisco Crime Classification](https://www.kaggle.com/c/sf-crime).
 
