@@ -342,5 +342,8 @@ saveGIF(trace.animate(), interval = .9, movie.name="WestOakLanePA.gif",ani.width
 
 
 ```
+### Look For Patterns
+
+The interval has been slowed down in this graph, and you'll have to do some visual digging to find patterns.
 
 ![alt tag](https://raw.githubusercontent.com/mchirico/crime/master/images/WestOakLanePA.gif)
