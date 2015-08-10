@@ -150,7 +150,7 @@ Hmm... This seems to show it's on the decline. Oh, by the way, did you see the b
 
 ```
 
-#Maps
+###Maps
 
 ```{r}
 # You can create map where every you like
@@ -219,7 +219,7 @@ p
 [![alt text](https://github.com/mchirico/crime/blob/master/images/map1.png)](https://raw.githubusercontent.com/mchirico/crime/master/images/map1.png)
 
 
-#Animated Maps
+###Animated Maps
 
 If you're working on Mac OS X, you may need to install ImageMagick. I'm using the library(animation) in R, in addition to ImageMagick.
 
@@ -284,7 +284,7 @@ saveGIF(trace.animate(), interval = .4, movie.name="cheltenhamPhilly.gif",ani.wi
 ```
 
 
-## Questions: 
+###Questions: 
 
 Would you burglarize the same house, again and again? Would the victims adapt and provide some type of defense?  Would the same philosophy apply to other crimes? Let's see.  If we take a small section, and look at it over the span of a couple of year, does it appear that new areas get targeted?
 
