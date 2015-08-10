@@ -347,3 +347,49 @@ saveGIF(trace.animate(), interval = .9, movie.name="WestOakLanePA.gif",ani.width
 The interval has been slowed down in this graph, and you'll have to do some visual digging to find patterns.
 
 ![alt tag](https://raw.githubusercontent.com/mchirico/crime/master/images/WestOakLanePA.gif)
+
+
+
+### Back to Basics
+
+```r
+
+x <- filter(d,
+         grepl('Thefts',TEXT_GENERAL_CODE) |
+         grepl('Theft from Vehicle',TEXT_GENERAL_CODE) |
+         grepl('Burglary Residential',TEXT_GENERAL_CODE) |  
+         grepl('Aggravated Assault No Firearm',TEXT_GENERAL_CODE)|
+           grepl('Robbery No Firearm',TEXT_GENERAL_CODE)|
+          grepl('Motor Vehicle Theft',TEXT_GENERAL_CODE))
+
+x$wday = wday(x$mdate)
+tbl_df(x)
+
+# Okay, rank the classification of crime in Philadelphia
+counts <- summarise(group_by(x, wday), Counts=length(wday))
+counts <- counts[order(-counts$Counts),]
+counts
+
+# Monday is the highest crime date?
+
+# What about just one group, Burglary Residential
+
+x <- filter(d,
+                  grepl('Burglary Residential',TEXT_GENERAL_CODE) )
+         
+counts <- summarise(group_by(x, wday), Counts=length(wday))
+counts <- counts[order(-counts$Counts),]
+counts
+
+# Also looks like Monday  (wday==2)
+
+x$month = month(x$mdate)
+tbl_df(x)
+
+counts <- summarise(group_by(x, month), Counts=length(month))
+counts <- counts[order(-counts$Counts),]
+counts
+
+# July, Aug Top months for Burglary, Feb has the lowest. Snow?
+
+```
