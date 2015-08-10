@@ -342,5 +342,5 @@ saveGIF(trace.animate(), interval = .9, movie.name="WestOakLanePA.gif",ani.width
 
 
 ```
-![alt tag](https://raw.githubusercontent.com/mchirico/crime/master/images/WestOakLanePA.gif)
 
+![alt tag](https://raw.githubusercontent.com/mchirico/crime/master/images/WestOakLanePA.gif)
